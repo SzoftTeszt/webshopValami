@@ -41,3 +41,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+userminta-firebase-adminsdk-fbsvc-daab807034.json
+environment.ts
